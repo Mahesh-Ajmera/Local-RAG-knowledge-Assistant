@@ -1,0 +1,9 @@
+File		What you will learn
+config.py	Environment variables and configuration
+ingestion.py	Loading, preprocessing and chunking
+vector_store.py	Embeddings and vector database
+graph.py	Retrieval, generation and orchestration
+ingest.py	Executing the ingestion pipeline
+ask.py		Testing RAG through the terminal
+app.py		Building the interactive application
+
